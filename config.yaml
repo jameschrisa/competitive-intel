@@ -1,0 +1,38 @@
+# Competitor websites to monitor
+competitors:
+  - name: "Competitor A"
+    url: "https://example-competitor-a.com"
+    selectors:
+      hero_headline: "h1"
+      main_benefits: ".benefits, .features"
+      pricing: ".pricing, .price"
+
+  - name: "Competitor B"
+    url: "https://example-competitor-b.com"
+    selectors:
+      hero_headline: "h1, .hero-title"
+      main_benefits: ".value-props, .benefits"
+      pricing: ".pricing-section"
+
+# Scheduling settings
+schedule:
+  # Run on the 1st of every month at 9 AM
+  day: 1
+  hour: 9
+  minute: 0
+
+# Analysis settings
+analysis:
+  # Minimum change threshold to report (0.1 = 10% similarity difference)
+  change_threshold: 0.15
+
+  # Elements to track for changes
+  track_elements:
+    - hero_headline
+    - main_benefits
+    - pricing
+    - key_features
+
+# Database settings
+database:
+  path: "data/snapshots.db"
